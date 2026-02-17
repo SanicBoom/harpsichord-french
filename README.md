@@ -1,0 +1,24 @@
+# Harpsichord, French
+
+Harpsichord, French samples for [Sanic Boom](https://sanicboom.com).
+
+## Source
+
+Samples from the [Versilian Community Sample Library (VCSL)](https://github.com/sgossner/VCSL) by Versilian Studios LLC.
+
+## License
+
+**CC0 / Public Domain** — free to use for any purpose with no restrictions.
+
+## Samples
+
+58 samples available. See `library.json` for the full alias list.
+
+## Usage
+
+```sanic
+import "github:SanicBoom/harpsichord-french"
+
+let snd = sample("lib:harpsichord-french/releases_2_rel_as0_rr1")
+play snd
+```

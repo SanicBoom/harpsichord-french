@@ -62,5 +62,175 @@
     "sustains_2_normal_gs2_rr1": "sustains/Harpsi2_Normal_G#2_rr1_Main.wav",
     "sustains_2_normal_gs3_rr1": "sustains/Harpsi2_Normal_G#3_rr1_Main.wav",
     "sustains_2_normal_gs4_rr1": "sustains/Harpsi2_Normal_G#4_rr1_Main.wav"
-  }
+  },
+  "noteMap": [
+    {
+      "note": "D0",
+      "sample": "releases_2_rel_d0_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G#0",
+      "sample": "releases_2_rel_gs0_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "A#0",
+      "sample": "releases_2_rel_as0_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C1",
+      "sample": "releases_2_rel_c1_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "D1",
+      "sample": "releases_2_rel_d1_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E1",
+      "sample": "releases_2_rel_e1_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "F#1",
+      "sample": "releases_2_rel_fs1_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G#1",
+      "sample": "releases_2_rel_gs1_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "A#1",
+      "sample": "releases_2_rel_as1_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C2",
+      "sample": "releases_2_rel_c2_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "D2",
+      "sample": "releases_2_rel_d2_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E2",
+      "sample": "releases_2_rel_e2_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "F#2",
+      "sample": "releases_2_rel_fs2_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G#2",
+      "sample": "releases_2_rel_gs2_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "A#2",
+      "sample": "releases_2_rel_as2_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C3",
+      "sample": "releases_2_rel_c3_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "D3",
+      "sample": "releases_2_rel_d3_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E3",
+      "sample": "releases_2_rel_e3_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "F#3",
+      "sample": "releases_2_rel_fs3_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G#3",
+      "sample": "releases_2_rel_gs3_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "A#3",
+      "sample": "releases_2_rel_as3_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C4",
+      "sample": "releases_2_rel_c4_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "D4",
+      "sample": "releases_2_rel_d4_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E4",
+      "sample": "releases_2_rel_e4_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "F#4",
+      "sample": "releases_2_rel_fs4_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G#4",
+      "sample": "releases_2_rel_gs4_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "A#4",
+      "sample": "releases_2_rel_as4_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C5",
+      "sample": "releases_2_rel_c5_rr1",
+      "loVel": 0,
+      "hiVel": 127
+    }
+  ]
 }
